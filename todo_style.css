@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.task-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+li {
+    background: #f2f2f2;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.circle {
+    width: 23px;
+    height: 23px;
+    min-width: 23px;
+    border: 2px solid #667eea;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    padding: 0;
+}
+
+li.completed .circle {
+    background: #28a745;
+    border-color: #28a745;
+}
+
+li.completed .circle::after {
+    content: "✓";
+    color: white;
+    font-size: 15px;
+}
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #333;
+}
+
+li.completed .task-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.complete-btn {
+    background: #28a745;
+}
+
+.delete-btn {
+    background: #e74c3c;
+}
+
+.storage-info {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #28a745;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    .input-box {
+        flex-direction: column;
+    }
+
+    .input-box button {
+        width: 100%;
+    }
+
+    li {
+        flex-wrap: wrap;
+    }
+
+    .task-text {
+        min-width: 60%;
+    }
+}
